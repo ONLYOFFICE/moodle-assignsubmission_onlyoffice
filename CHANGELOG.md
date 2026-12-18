@@ -1,5 +1,9 @@
 # Change Log
 
+## [Unreleased]
+### Changed
+- fix truncated file template options in German and Spanish
+
 ## 4.2.0
 ### Added
 - ability to open the editor in fullscreen mode
